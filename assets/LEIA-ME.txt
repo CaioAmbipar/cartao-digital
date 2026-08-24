@@ -1,0 +1,12 @@
+Coloque aqui os arquivos de imagem que quiser usar na página, por exemplo:
+
+  foto-perfil.jpg   -> sua foto de perfil (referenciada em CONFIG.fotoUrl no index.html)
+  logo-empresa.png  -> logo da empresa (opcional, não usado por padrão no layout atual)
+
+Se você não colocar nenhuma foto, o cartão exibe automaticamente um
+círculo com suas iniciais no lugar da foto — não é necessário fazer
+nada além disso.
+
+Dica de tamanho recomendado para a foto: quadrada, mínimo 300x300px,
+formato JPG ou PNG, nome do arquivo exatamente "foto-perfil.jpg"
+(ou ajuste o caminho em CONFIG.fotoUrl dentro do index.html).
